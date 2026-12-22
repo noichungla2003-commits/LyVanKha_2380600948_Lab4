@@ -1,0 +1,4 @@
+-r aes_rsa_socket/requirements.txt
+-r dh_key_pair/requirements.txt
+-r websocket/requirements.txt
+PyQt5>=5.15,<6
